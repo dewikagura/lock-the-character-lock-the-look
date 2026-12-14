@@ -1,0 +1,12 @@
+# Lock the Character, Lock the Look
+
+[![competition](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/competition.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/dewikagura/lock-the-character-lock-the-look/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/dewikagura/lock-the-character-lock-the-look/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
+A reusable locked-spec formula for AI video: paste the character anchors
+verbatim into every shot, swap only the action, setting, and line slots,
+and keep seed, voice, finish, and QC thresholds frozen so the character,
+voice, and look stay identical across scenes.
+
+Run `python3 main.py` — it writes the formula to `/output/entry.txt`.
